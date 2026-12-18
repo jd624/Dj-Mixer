@@ -1,0 +1,15 @@
+{
+  "name": "الشامي - My Music",
+  "short_name": "الشامي",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0b0f",
+  "theme_color": "#1db954",
+  "icons": [
+    {
+      "src": "covers/hawaya.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
